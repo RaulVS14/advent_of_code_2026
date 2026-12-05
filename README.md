@@ -4,6 +4,8 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), implemente
 
 The project focuses on solving the daily puzzles while practicing problem-solving, algorithms, data structures, and writing clean, maintainable Python code.
 
+Project started: 5. December 2026 03:49
+
 ## Tech Stack
 
 - **Python 3.14+**
