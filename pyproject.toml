@@ -1,0 +1,74 @@
+[project]
+name = "advent-of-code-2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[dependency-groups]
+dev = [
+  "mypy>=2.4.1",
+  "pre-commit>=4.7.0",
+  "pytest>=9.2.0",
+  "pytest-cov>=7.1.0",
+  "ruff>=0.17.6",
+]
+
+
+# ==== RUFF
+[tool.ruff.lint]
+select = [
+  "E",
+  "F",
+  "UP",
+  "B",
+  "SIM",
+  "I",
+  # "T201",
+  "RUF100"
+]
+
+[tool.ruff]
+line-length = 88
+force-exclude = true
+output-format = "concise"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+# ==== PYTEST
+[tool.pytest.ini_options]
+addopts = ["-vs",
+  "--tb=short",
+  "--cov=utils",
+  "--cov-report=term-missing",
+  "--cov=utils",
+  "--cov-report=term",
+  "--cov-fail-under=80",
+]
+python_files = [
+  "test_*.py"
+]
+pythonpath = [
+  "src"
+]
+testpaths = [
+  "tests"
+]
+filterwarnings = [
+  "error"
+]
+
+# ==== MYPY
+[tool.mypy]
+mypy_path = "src"
+explicit_package_bases = true
+exclude_gitignore = true
+warn_unused_ignores = true
+enable_error_code = [
+  "truthy-bool"
+]
