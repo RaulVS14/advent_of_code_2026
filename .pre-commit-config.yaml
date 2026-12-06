@@ -1,3 +1,5 @@
+fail_fast: true
+
 repos:
   # General file checks
   - repo: https://github.com/pre-commit/pre-commit-hooks
@@ -17,7 +19,7 @@ repos:
     rev: v0.14.10
     hooks:
       - id: ruff
-        args: [--fix]
+        args: [ --fix ]
       - id: ruff-format
 
   # Mypy type checking
@@ -25,8 +27,8 @@ repos:
     rev: v1.19.1
     hooks:
       - id: mypy
-        additional_dependencies: []
-        args: [--config-file=pyproject.toml, src]
+        additional_dependencies: [ ]
+        args: [ --config-file=pyproject.toml, src ]
         pass_filenames: false
 
   # Pytest
@@ -36,5 +38,5 @@ repos:
         name: pytest + coverage
         entry: uv run pytest
         language: system
-        types: [python]
+        types: [ python ]
         pass_filenames: false
